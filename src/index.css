@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #f4f1ea;
+  --text: #1f1f1c;
+  --text-muted: #5b5a52;
+  --border: #d9d1c4;
+  --panel: #fff8ee;
+  --panel-dark: #f0e7d8;
+  --row: #fffdf8;
+  --accent: #c46a3c;
+  --accent-soft: rgba(196, 106, 60, 0.3);
+  --badge: rgba(31, 31, 28, 0.08);
+  --badge-soft: rgba(196, 106, 60, 0.15);
+  --shadow-soft: rgba(39, 33, 25, 0.12) 0 20px 40px -30px,
+    rgba(39, 33, 25, 0.18) 0 10px 30px -20px;
+
+  --sans: 'Manrope', 'Segoe UI', sans-serif;
+  --heading: 'Space Grotesk', 'Segoe UI', sans-serif;
+
+  font: 16px/150% var(--sans);
+  letter-spacing: 0.2px;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top left, #fff3dd, transparent 50%),
+    radial-gradient(circle at 20% 70%, #fdebd2, transparent 55%), var(--bg);
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  color: var(--text);
+  margin: 0;
+}
+
+h1 {
+  font-size: 48px;
+  letter-spacing: -1.2px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+p {
+  margin: 0;
+}
+
+strong {
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  font-family: inherit;
+}
+
+input:focus,
+select:focus,
+button:focus {
+  outline: 2px solid rgba(196, 106, 60, 0.35);
+  outline-offset: 2px;
+}
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 34px;
+  }
+}
